@@ -1,0 +1,8 @@
+# Preserve fixed inputs, license originals, templates and image metadata.
+* -text
+/README.md text eol=lf
+/BUILDING.md text eol=lf
+/.gitattributes text eol=lf
+/.gitignore text eol=lf
+/SOURCE-FILES.json text eol=lf
+/payload-template/resources/third-party/README.ijg -text

@@ -1,0 +1,23 @@
+node_modules/
+dist/
+packaged/
+release/
+.local/
+*.sqlite*
+*.db*
+*.jpg
+*.jpeg
+*.png
+*.arw
+*.nef
+*.cr3
+*.xmp
+*.log
+*.csv
+.env*
+cache/
+coverage/
+*.exe
+*.zip
+# Adopted product logo source
+!assets/komasort-film-k-public.png

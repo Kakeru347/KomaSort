@@ -1,0 +1,108 @@
+{
+  "name": "komasort",
+  "version": "1.0.0",
+  "description": "写真の取り込み・選別・比較と撮影分析",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "npm run build && electron .",
+    "check": "tsc && biome lint desktop src tests --reporter=summary",
+    "format": "prettier --write desktop src tests build.mjs verify.cjs",
+    "test": "tsx --test tests/*.test.ts",
+    "e2e": "npm run build && tsx tests/ui.ts && tsx tests/layout.ts && tsx tests/panels.ts && tsx tests/startup.ts",
+    "pack": "node build.mjs --pack && electron-builder --win --dir --x64 --publish never",
+    "pack:local": "node build.mjs --pack && electron-builder --win --dir --x64 --publish never --config.electronDist=node_modules/electron/dist"
+  },
+  "keywords": [],
+  "author": "LaboxWorks",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@xmldom/xmldom": "^0.9.12",
+    "exifr": "^7.1.3",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.11",
+    "@fluentui/svg-icons": "1.1.348",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "esbuild": "^0.28.2",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  },
+  "private": true,
+  "build": {
+    "compression": "normal",
+    "afterPack": "verify.cjs",
+    "publish": null,
+    "appId": "com.laboxworks.komasort",
+    "productName": "KomaSort",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      {
+        "from": "packaged/dist",
+        "to": "dist",
+        "filter": [
+          "main.js",
+          "preload.js",
+          "app.js",
+          "app.css",
+          "index.html",
+          "guide/folder.webp",
+          "guide/scan.webp",
+          "guide/rating.webp",
+          "guide/output.webp",
+          "guide/cache.webp",
+          "guide/delete.webp",
+          "icon.png"
+        ]
+      },
+      "package.json",
+      "!node_modules/@img/sharp-wasm32{,/**/*}"
+    ],
+    "npmRebuild": false,
+    "asarUnpack": [
+      "node_modules/@img/**/*",
+      "node_modules/sharp/**/*"
+    ],
+    "win": {
+      "signExecutable": false,
+      "icon": "packaged/icon.ico",
+      "target": "dir"
+    },
+    "extraResources": [
+      {
+        "from": "packaged/notices-win-x64",
+        "to": "third-party",
+        "filter": [
+          "**/*"
+        ]
+      }
+    ],
+    "extraFiles": [
+      "README.md",
+      "LICENSE.txt",
+      {
+        "from": "packaged/使い方.txt",
+        "to": "使い方.txt"
+      }
+    ],
+    "afterAllArtifactBuild": "build/portable.cjs",
+    "beforePack": "build/guard.cjs",
+    "copyright": "Copyright © 2026 LaboxWorks"
+  },
+  "overrides": {
+    "tar": "8.1.10",
+    "semver@7": "7.8.6"
+  }
+}

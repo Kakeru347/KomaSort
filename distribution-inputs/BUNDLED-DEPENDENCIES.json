@@ -1,0 +1,421 @@
+{
+  "id": "1.0.0-candidate9",
+  "distribution": {
+    "ownCode": [
+      "KomaSort launcher C# / .NET Framework (OS supplied)",
+      "KomaSort 1.0.0 application and package metadata"
+    ],
+    "bundledThirdParty": [
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT",
+        "form": "JavaScript bundled in app.js",
+        "lockURL": "https://registry.npmjs.org/react/-/react-19.3.1.tgz",
+        "lockSSRI": "sha512-QNhWdt7nrgVWWQG58QuGsAR3jv3Hbe4mb4vz7w2csnHavciZJgda1CPNaldF6eVxv90ud3jUXpKlHL69gO38yw=="
+      },
+      {
+        "name": "react-dom",
+        "version": "19.3.1",
+        "license": "MIT",
+        "form": "JavaScript bundled in app.js",
+        "lockURL": "https://registry.npmjs.org/react-dom/-/react-dom-19.3.1.tgz",
+        "lockSSRI": "sha512-Y0bARz53lhEC1NMCASs0/j+faB/zqt3R8hpvg1e8+61ZVJ4UL0UdC4cBbXfZMcIuhrfgeILTLe+ZeBCavQPtKQ=="
+      },
+      {
+        "name": "scheduler",
+        "version": "0.28.0",
+        "license": "MIT",
+        "form": "JavaScript bundled in app.js",
+        "lockURL": "https://registry.npmjs.org/scheduler/-/scheduler-0.28.0.tgz",
+        "lockSSRI": "sha512-juorfCmIkIw8tT+p5BXSm6PJjQF/ycEYmKyzURCIt/RaZIhL+PulbQ9Yu2z1HdOJDdqDTlxA1+xKBmHXJsczAw=="
+      },
+      {
+        "name": "@fluentui/svg-icons",
+        "version": "1.1.348",
+        "license": "MIT",
+        "form": "SVG data in app.js",
+        "lockURL": "https://registry.npmjs.org/@fluentui/svg-icons/-/svg-icons-1.1.348.tgz",
+        "lockSSRI": "sha512-NbIPFqGAf8FhYumpsuuUw5/vEaFmZZ9mY9WcWw5/c/uOlzpHYObDhoHVibHBZ2ciF2fGOpnU5Sgp2soRLL5kTQ=="
+      }
+    ],
+    "nativeDependencyBinaries": [],
+    "retainedNotices": "License originals and NOTICE files unchanged; explanatory third-party README revised for direct-download split. Downloaded runtime/downloads must not be redistributed.",
+    "notices": [
+      {
+        "path": "@img__colour-LICENSE.txt",
+        "bytes": 4433,
+        "sha256": "e2eaa4603c14cb26f301e88648c12a853fa3f0f5da6d4b0972958c666e7f2ab8"
+      },
+      {
+        "path": "@img__sharp-win32-x64-LICENSE.txt",
+        "bytes": 10464,
+        "sha256": "dc1f5d2d43c5531dfe0acaf4e950ea5dbe3e61e1850cf0e983bda7efc10d6693"
+      },
+      {
+        "path": "@xmldom__xmldom-LICENSE.txt",
+        "bytes": 1298,
+        "sha256": "4da724fc305d81606b245b324d4d2586916b9d248b23d82183df753ace0fdf71"
+      },
+      {
+        "path": "ASSETS.md",
+        "bytes": 4824,
+        "sha256": "fb905bbdcdb3eebb4d06f9b6b2d0248e0c899419ad02ceba675182cca7ebe394"
+      },
+      {
+        "path": "FLUENT-ICONS.json",
+        "bytes": 11796,
+        "sha256": "9e77d802117bc43aca3aa0b0caf5a22f69be14f4183f98e453cc839d6fb0b434"
+      },
+      {
+        "path": "FluentUI-System-Icons-LICENSE.txt",
+        "bytes": 1078,
+        "sha256": "69bc45dc42b9acb96a69823adbc6ae538374e3c0bde169b855b32c48eaaef52f"
+      },
+      {
+        "path": "FluentUI-System-Icons-NOTICE.txt",
+        "bytes": 3911,
+        "sha256": "2fb367a84df52c8b6f8401119708014b327f595554d41712d7407151c9ce73ef"
+      },
+      {
+        "path": "GPL-3.0.txt",
+        "bytes": 32451,
+        "sha256": "d1583fcda0d81f521253a7caa8d98eb6046a3d736b654d2eef9ac95c65b8ac64"
+      },
+      {
+        "path": "LGPL-3.0.txt",
+        "bytes": 7633,
+        "sha256": "80d5afa6fd4237e5ee06c32c60ec221b395ee63a3e41f4c8fd672061afecf75e"
+      },
+      {
+        "path": "LICENSE.electron.txt",
+        "bytes": 1096,
+        "sha256": "5154e165bd6c2cc0cfbcd8916498c7abab0497923bafcd5cb07673fe8480087d"
+      },
+      {
+        "path": "LICENSES.chromium.html",
+        "bytes": 5716797,
+        "sha256": "438eec3367c72097014af514ec0b7ddb3c8cc0830f7f699ab396931ed96ee888"
+      },
+      {
+        "path": "LICENSES.chromium.txt",
+        "bytes": 5515938,
+        "sha256": "3459b0ac5fcc550fea6c7c974b2a80f2a08b73e7b32c39221478d53de34954a1"
+      },
+      {
+        "path": "PACKAGES.json",
+        "bytes": 6844,
+        "sha256": "c204fca8e32d26b3384ccb1ae4e8398037203a1a80a481352e9ee5867ae291a2"
+      },
+      {
+        "path": "README.ijg",
+        "bytes": 12715,
+        "sha256": "f4a85f8677ca4e41b185c0a9f7c31a30ddb9ce43c561483ee92ef12db37c2a10"
+      },
+      {
+        "path": "README.md",
+        "bytes": 3847,
+        "sha256": "e7f1a616c06dea4fbcc780060929b80099af6d9cf035c17b9a4208127c74fed3"
+      },
+      {
+        "path": "SOURCES.json",
+        "bytes": 5978,
+        "sha256": "b779529e3ff4ded88908b88f9cc878aefc05631a695d80ad9bccebe714424af8"
+      },
+      {
+        "path": "aom-3.15.3-LICENSE.txt",
+        "bytes": 1316,
+        "sha256": "4764a286d8b2faeaf42f4418e7d7a28d58fc8fd4d00a3d0a7f44b0a4099de7f2"
+      },
+      {
+        "path": "aom-3.15.3-PATENTS.txt",
+        "bytes": 5701,
+        "sha256": "661fb8e504744e95587b556b94a58343448300606a41bea8c7a9b97125696e61"
+      },
+      {
+        "path": "cairo-1.18.6-COPYING.txt",
+        "bytes": 1576,
+        "sha256": "67228a9f7c5f9b67c58f556f1be178f62da4d9e2e6285318d8c74d567255abdf"
+      },
+      {
+        "path": "cairo-1.18.6-LGPL.txt",
+        "bytes": 26533,
+        "sha256": "9e9e8608c4cdda51a78cc3a385f4ec9a2e4c96d5ecad74ac8bca5fca3e563b7d"
+      },
+      {
+        "path": "cairo-1.18.6-MPL.txt",
+        "bytes": 25755,
+        "sha256": "53692a2ed6c6a2c6ec9b32dd0b820dfae91e0a1fcdf625ca9ed0bdf8705fcc4f"
+      },
+      {
+        "path": "cgif-0.5.4-LICENSE.txt",
+        "bytes": 1099,
+        "sha256": "7264dede477abab4ac3fe8236beb8153845c04ccd33b18f281085087e219fc6d"
+      },
+      {
+        "path": "detect-libc-LICENSE.txt",
+        "bytes": 11970,
+        "sha256": "d3e38ff37215c7e9eaad68ab6e9331ca478ce8e93d04312b42b252e21a25f3d7"
+      },
+      {
+        "path": "exifr-LICENSE.txt",
+        "bytes": 1081,
+        "sha256": "e32a745bc4816c774d8e26bb9f04acde451b54669079e8b728d22fe9805c1225"
+      },
+      {
+        "path": "expat-2.11.0-COPYING.txt",
+        "bytes": 1144,
+        "sha256": "31b15de82aa19a845156169a17a5488bf597e561b2c318d159ed583139b25e87"
+      },
+      {
+        "path": "fontconfig-2.18.4-COPYING.txt",
+        "bytes": 8616,
+        "sha256": "51a51aa9823704fd90bccc616cdd17ebabb5b2b3e9cbde886ca02c7002288067"
+      },
+      {
+        "path": "freetype-2.15.0-FTL.txt",
+        "bytes": 6743,
+        "sha256": "5a5ee54c5001bbad1cdc1a57cc3dd4c42199b2da09d39c7ee41fab002d02967f"
+      },
+      {
+        "path": "fribidi-1.0.18-COPYING.txt",
+        "bytes": 26419,
+        "sha256": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95"
+      },
+      {
+        "path": "glib-2.91.0-COPYING.txt",
+        "bytes": 25967,
+        "sha256": "fa6f36630bb1e0c571d34b2bbdf188d08495c9dbf58f28cac112f303fc1f58fb"
+      },
+      {
+        "path": "harfbuzz-15.2.0-COPYING.txt",
+        "bytes": 1971,
+        "sha256": "ba8f810f2455c2f08e2d56bb49b72f37fcf68f1f4fade38977cfd7372050ad64"
+      },
+      {
+        "path": "highway-1.4.0-LICENSE.txt",
+        "bytes": 20785,
+        "sha256": "e340270d4f64384569a91d546acb5b094d69ce47f0c015db77abb74dc6f815af"
+      },
+      {
+        "path": "lcms-2.20-LICENSE.txt",
+        "bytes": 1080,
+        "sha256": "6dbd60437f8ef91d8de1f08ad75882547fd4931bfcc3566a0735f28db1484d31"
+      },
+      {
+        "path": "libarchive-3.8.11-COPYING.txt",
+        "bytes": 3089,
+        "sha256": "30e556b3959e3985d66efefec5eaac51d4995053caa1d3cffe6eb916f146f229"
+      },
+      {
+        "path": "libexif-0.6.26-COPYING.txt",
+        "bytes": 26434,
+        "sha256": "36b6d3fa47916943fd5fec313c584784946047ec1337a78b440e5992cb595f89"
+      },
+      {
+        "path": "libffi-3.8.2-LICENSE.txt",
+        "bytes": 1132,
+        "sha256": "17b64dc60f3b6897a60f971e288b973f655c2edcdf08b25f3c3dd5549857881c"
+      },
+      {
+        "path": "libheif-1.23.7-COPYING.txt",
+        "bytes": 44366,
+        "sha256": "fa81ce652315b013359d6e8e4744335f31a50c7c192907176d3632f78a3b4596"
+      },
+      {
+        "path": "libimagequant-2.4.1-COPYRIGHT.txt",
+        "bytes": 1851,
+        "sha256": "7391bfbcde4404cefb9849553362c3ab436f929f5cc1abb57071ec045590ee99"
+      },
+      {
+        "path": "libpng-1.6.59-LICENSE.txt",
+        "bytes": 5345,
+        "sha256": "bdb0a645ea18c60507d0368379b1ac5474b92255fcc2d115e07486a7672ba526"
+      },
+      {
+        "path": "librsvg-2.63.4-COPYING.txt",
+        "bytes": 26530,
+        "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551"
+      },
+      {
+        "path": "libtiff-4.7.2-LICENSE.md",
+        "bytes": 2416,
+        "sha256": "0e27c2382d7b8147972bbb746e04059a1152c8d0fda9d03ef1399d1a433c4ade"
+      },
+      {
+        "path": "libultrahdr-2.0.2-LICENSE.txt",
+        "bytes": 12566,
+        "sha256": "c9247b5cb07866938643cc238292434e6f2af8642e1fce10771c0e4cc7909316"
+      },
+      {
+        "path": "libvips-8.18.8-LICENSE.txt",
+        "bytes": 26530,
+        "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551"
+      },
+      {
+        "path": "libvips-versions.json",
+        "bytes": 596,
+        "sha256": "d0211cc39f91a017b11f9fca1a963265d4a9be514c24a2d14f68a6034e5a9222"
+      },
+      {
+        "path": "libwebp-1.6.0-COPYING.txt",
+        "bytes": 1496,
+        "sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf"
+      },
+      {
+        "path": "libxml2-2.15.4-COPYING.txt",
+        "bytes": 1314,
+        "sha256": "5d4873884a890122a4b9b20ad56ac6f7da1d796a5bfcf04a427970ac96217626"
+      },
+      {
+        "path": "mozjpeg-0826579-LICENSE.md",
+        "bytes": 5620,
+        "sha256": "96f5b328adbb78eeaaec6980d73fd558cb1e4d62560ed615646bc3cf5e532430"
+      },
+      {
+        "path": "pango-1.58.2-COPYING.txt",
+        "bytes": 25292,
+        "sha256": "d245807f90032872d1438d741ed21e2490e1175dc8aa3afa5ddb6c8e529b58e5"
+      },
+      {
+        "path": "pixman-0.46.4-COPYING.txt",
+        "bytes": 2087,
+        "sha256": "fac9270f0987b96ff4533fca3548c633e02083cbba4a0172a3b149b2e4019793"
+      },
+      {
+        "path": "proxy-libintl-0.5-COPYING.txt",
+        "bytes": 25292,
+        "sha256": "d245807f90032872d1438d741ed21e2490e1175dc8aa3afa5ddb6c8e529b58e5"
+      },
+      {
+        "path": "react-LICENSE.txt",
+        "bytes": 1088,
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+      },
+      {
+        "path": "react-dom-LICENSE.txt",
+        "bytes": 1088,
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+      },
+      {
+        "path": "scheduler-LICENSE.txt",
+        "bytes": 1088,
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+      },
+      {
+        "path": "semver-LICENSE.txt",
+        "bytes": 765,
+        "sha256": "4ec3d4c66cd87f5c8d8ad911b10f99bf27cb00cdfcff82621956e379186b016b"
+      },
+      {
+        "path": "sharp-LICENSE.txt",
+        "bytes": 10883,
+        "sha256": "8dcd2d1f85ed125632cbb08da475ab6f54b2f8dbd35d496142f975dc725621d4"
+      },
+      {
+        "path": "sharp-libvips-1.3.5-NOTICES.md",
+        "bytes": 4230,
+        "sha256": "6f0d5086e3bcbee12bcdacf5878b31d1104002aeecaeb241d3fff466108082fe"
+      },
+      {
+        "path": "sharp-win32-x64-NOTICE.md",
+        "bytes": 4913,
+        "sha256": "3d083ada5ebafe1e6c227daa7b061d4254b61df4a3901c359ffdeac817ce5866"
+      },
+      {
+        "path": "zlib-ng-2.3.3-LICENSE.md",
+        "bytes": 867,
+        "sha256": "6c9f0d975b41afaa34d22f55bb8986ce69e5cb7ad327cb2b28820cd425edf5ee"
+      }
+    ]
+  },
+  "localAfterConsent": {
+    "downloadedSeparately": [
+      {
+        "name": "Electron",
+        "version": "45.8.2",
+        "file": "electron-v45.8.2-win32-x64.zip",
+        "url": "https://github.com/electron/electron/releases/download/v45.8.2/electron-v45.8.2-win32-x64.zip",
+        "sha256": "995589212d0daceb6e37e828dcc565765c343aba9bf2b7acbc4f912c8b1be3b3",
+        "bytes": 158598101,
+        "integrity": "",
+        "kind": "zip"
+      },
+      {
+        "name": "sharp",
+        "version": "0.35.6",
+        "file": "sharp-0.35.6.tgz",
+        "url": "https://registry.npmjs.org/sharp/-/sharp-0.35.6.tgz",
+        "sha256": "a25cc735c6353da86410bbdbd2d8de88d66f6bf392cb791f2a70c3b784df2022",
+        "bytes": 216379,
+        "integrity": "sha512-6MTx2/BiKtKIqmYG49Rovjaw9pSk/CM8w4Dy6gMCPFKw+ZpK/icwIJQnEGlkIzCR+HS4arUBzxNM6sE9CgNyeA==",
+        "kind": "tgz"
+      },
+      {
+        "name": "@img/sharp-win32-x64",
+        "version": "0.35.6",
+        "file": "sharp-win32-x64-0.35.6.tgz",
+        "url": "https://registry.npmjs.org/@img/sharp-win32-x64/-/sharp-win32-x64-0.35.6.tgz",
+        "sha256": "06ef6ca2a5f796e0ee177765089e65c26eb5cbbe244e1843620c82846ce7bb37",
+        "bytes": 8673686,
+        "integrity": "sha512-EUgDbmorr4LYwGXHxhioVad3HkCu3kFVuuDzIQqEKrk6XwOCxXEIgqQchMdZpzfb1rnWLa/jDlC2ZLU5hz6zNQ==",
+        "kind": "tgz"
+      },
+      {
+        "name": "@img/colour",
+        "version": "1.1.0",
+        "file": "colour-1.1.0.tgz",
+        "url": "https://registry.npmjs.org/@img/colour/-/colour-1.1.0.tgz",
+        "sha256": "6c2df3ac33d4b8647191ad8942a579e6004be00c25846677eab85f04702d85b1",
+        "bytes": 17410,
+        "integrity": "sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==",
+        "kind": "tgz"
+      },
+      {
+        "name": "detect-libc",
+        "version": "2.1.2",
+        "file": "detect-libc-2.1.2.tgz",
+        "url": "https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz",
+        "sha256": "270dec0fc06cff86481da8af2dd8f18dee6b602790b14ef0e1c2c18d7da39427",
+        "bytes": 7776,
+        "integrity": "sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==",
+        "kind": "tgz"
+      },
+      {
+        "name": "semver",
+        "version": "7.8.6",
+        "file": "semver-7.8.6.tgz",
+        "url": "https://registry.npmjs.org/semver/-/semver-7.8.6.tgz",
+        "sha256": "c6584c324e8b1e5d0403c6c16ee2b25dd61567c13f0449a58820350c21cd71bf",
+        "bytes": 33566,
+        "integrity": "sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==",
+        "kind": "tgz"
+      },
+      {
+        "name": "@xmldom/xmldom",
+        "version": "0.9.12",
+        "file": "xmldom-0.9.12.tgz",
+        "url": "https://registry.npmjs.org/@xmldom/xmldom/-/xmldom-0.9.12.tgz",
+        "sha256": "08245e18c248b957b4c6e07f8549ad5f55ae11b7a8abd4c1113a0fd61ddc67ee",
+        "bytes": 109708,
+        "integrity": "sha512-5AXjrcMClTryPe9LgZrygpB1lj7s0S9E0+W+AHaVKAVyHanafK86iPSvG5xHVSp/jC+VH1UXu0TAEmY279xH7A==",
+        "kind": "tgz"
+      },
+      {
+        "name": "exifr",
+        "version": "7.1.3",
+        "file": "exifr-7.1.3.tgz",
+        "url": "https://registry.npmjs.org/exifr/-/exifr-7.1.3.tgz",
+        "sha256": "cf2515f5eed3a60ed33d5d4ad709af6acbe5d69a36e0d36924d80cb8b66a0dc2",
+        "bytes": 390474,
+        "integrity": "sha512-g/aje2noHivrRSLbAUtBPWFbxKdKhgj/xr1vATDdUXPOFYJlQ62Ft0oy+72V6XLIpDJfHs6gXLbBLAolqOXYRw==",
+        "kind": "tgz"
+      }
+    ],
+    "runtimeFileCount": 364,
+    "runtimeBytes": 410176848,
+    "downloadBytes": 168047100,
+    "dataPath": "KomaSortLocal/runtime/KomaSortData",
+    "noSeparateSharpLibvipsPackage": "sharp-win32-x64 0.35.6 package contains the required DLLs; its lock entry has no libvips optional dependency. Do not add @img/sharp-libvips-win32-x64 1.3.5."
+  }
+}

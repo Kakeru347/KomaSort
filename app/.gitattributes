@@ -1,0 +1,5 @@
+# Preserve existing source and third-party bytes across Git checkout.
+* -text
+/.gitattributes text eol=lf
+/README.md text eol=lf
+/third-party/README.ijg -text

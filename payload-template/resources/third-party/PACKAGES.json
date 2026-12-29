@@ -1,0 +1,308 @@
+[
+  {
+    "name": "react",
+    "version": "19.3.1",
+    "license": "MIT",
+    "file": "react-LICENSE.txt"
+  },
+  {
+    "name": "react-dom",
+    "version": "19.3.1",
+    "license": "MIT",
+    "file": "react-dom-LICENSE.txt"
+  },
+  {
+    "name": "scheduler",
+    "version": "0.28.0",
+    "license": "MIT",
+    "file": "scheduler-LICENSE.txt"
+  },
+  {
+    "name": "@img/colour",
+    "version": "1.1.0",
+    "license": "MIT",
+    "file": "@img__colour-LICENSE.txt"
+  },
+  {
+    "name": "@img/sharp-win32-x64",
+    "version": "0.35.6",
+    "license": "Apache-2.0 AND LGPL-3.0-or-later",
+    "file": "@img__sharp-win32-x64-LICENSE.txt"
+  },
+  {
+    "name": "@xmldom/xmldom",
+    "version": "0.9.12",
+    "license": "MIT",
+    "file": "@xmldom__xmldom-LICENSE.txt"
+  },
+  {
+    "name": "detect-libc",
+    "version": "2.1.2",
+    "license": "Apache-2.0",
+    "file": "detect-libc-LICENSE.txt"
+  },
+  {
+    "name": "exifr",
+    "version": "7.1.3",
+    "license": "MIT",
+    "file": "exifr-LICENSE.txt"
+  },
+  {
+    "name": "semver",
+    "version": "7.8.6",
+    "license": "ISC",
+    "file": "semver-LICENSE.txt"
+  },
+  {
+    "name": "sharp",
+    "version": "0.35.6",
+    "license": "Apache-2.0",
+    "file": "sharp-LICENSE.txt"
+  },
+  {
+    "name": "Electron",
+    "version": "45.8.2",
+    "license": "MIT",
+    "file": "LICENSE.electron.txt"
+  },
+  {
+    "name": "Chromium",
+    "version": "Electron 45.8.2",
+    "license": "Third-party notices",
+    "file": "LICENSES.chromium.txt"
+  },
+  {
+    "name": "画像処理ライブラリの利用条件と入手先",
+    "version": "0.35.6",
+    "license": "第三者告知",
+    "file": "README.md"
+  },
+  {
+    "name": "GNU GPL",
+    "version": "3.0",
+    "license": "GPL-3.0",
+    "file": "GPL-3.0.txt"
+  },
+  {
+    "name": "GNU LGPL",
+    "version": "3.0",
+    "license": "LGPL-3.0",
+    "file": "LGPL-3.0.txt"
+  },
+  {
+    "name": "sharp Windows x64",
+    "version": "0.35.6",
+    "license": "Apache-2.0 AND LGPL-3.0-or-later",
+    "file": "sharp-win32-x64-NOTICE.md"
+  },
+  {
+    "name": "sharp-libvips",
+    "version": "1.3.5",
+    "license": "Third-party notices",
+    "file": "sharp-libvips-1.3.5-NOTICES.md"
+  },
+  {
+    "name": "aom",
+    "version": "3.15.3",
+    "license": "BSD 2-Clause + Alliance for Open Media Patent License 1.0",
+    "file": "aom-3.15.3-LICENSE.txt"
+  },
+  {
+    "name": "aom / AOM Patent License 1.0",
+    "version": "3.15.3",
+    "license": "AOM Patent License 1.0",
+    "file": "aom-3.15.3-PATENTS.txt"
+  },
+  {
+    "name": "libarchive",
+    "version": "3.8.11",
+    "license": "BSD 2-Clause",
+    "file": "libarchive-3.8.11-COPYING.txt"
+  },
+  {
+    "name": "cairo",
+    "version": "1.18.6",
+    "license": "Mozilla Public License 1.1",
+    "file": "cairo-1.18.6-COPYING.txt"
+  },
+  {
+    "name": "cairo / LGPL-2.1",
+    "version": "1.18.6",
+    "license": "LGPL-2.1",
+    "file": "cairo-1.18.6-LGPL.txt"
+  },
+  {
+    "name": "cairo / MPL-1.1",
+    "version": "1.18.6",
+    "license": "MPL-1.1",
+    "file": "cairo-1.18.6-MPL.txt"
+  },
+  {
+    "name": "cgif",
+    "version": "0.5.4",
+    "license": "MIT License",
+    "file": "cgif-0.5.4-LICENSE.txt"
+  },
+  {
+    "name": "libexif",
+    "version": "0.6.26",
+    "license": "LGPLv3（上流申告）",
+    "file": "libexif-0.6.26-COPYING.txt"
+  },
+  {
+    "name": "expat",
+    "version": "2.11.0",
+    "license": "MIT License",
+    "file": "expat-2.11.0-COPYING.txt"
+  },
+  {
+    "name": "libffi",
+    "version": "3.8.2",
+    "license": "MIT License",
+    "file": "libffi-3.8.2-LICENSE.txt"
+  },
+  {
+    "name": "fontconfig",
+    "version": "2.18.4",
+    "license": "fontconfig License (BSD-like)",
+    "file": "fontconfig-2.18.4-COPYING.txt"
+  },
+  {
+    "name": "freetype",
+    "version": "2.15.0",
+    "license": "freetype License (BSD-like)",
+    "file": "freetype-2.15.0-FTL.txt"
+  },
+  {
+    "name": "fribidi",
+    "version": "1.0.18",
+    "license": "LGPLv3（上流申告）",
+    "file": "fribidi-1.0.18-COPYING.txt"
+  },
+  {
+    "name": "glib",
+    "version": "2.91.0",
+    "license": "LGPLv3（上流申告）",
+    "file": "glib-2.91.0-COPYING.txt"
+  },
+  {
+    "name": "harfbuzz",
+    "version": "15.2.0",
+    "license": "MIT License",
+    "file": "harfbuzz-15.2.0-COPYING.txt"
+  },
+  {
+    "name": "libheif",
+    "version": "1.23.7",
+    "license": "LGPLv3（上流申告）",
+    "file": "libheif-1.23.7-COPYING.txt"
+  },
+  {
+    "name": "highway",
+    "version": "1.4.0",
+    "license": "BSD 3-Clause",
+    "file": "highway-1.4.0-LICENSE.txt"
+  },
+  {
+    "name": "libimagequant",
+    "version": "2.4.1",
+    "license": "BSD 2-Clause",
+    "file": "libimagequant-2.4.1-COPYRIGHT.txt"
+  },
+  {
+    "name": "lcms",
+    "version": "2.20",
+    "license": "MIT License",
+    "file": "lcms-2.20-LICENSE.txt"
+  },
+  {
+    "name": "mozjpeg",
+    "version": "0826579",
+    "license": "zlib License, IJG License, BSD 3-Clause",
+    "file": "mozjpeg-0826579-LICENSE.md"
+  },
+  {
+    "name": "pango",
+    "version": "1.58.2",
+    "license": "LGPLv3（上流申告）",
+    "file": "pango-1.58.2-COPYING.txt"
+  },
+  {
+    "name": "pixman",
+    "version": "0.46.4",
+    "license": "MIT License",
+    "file": "pixman-0.46.4-COPYING.txt"
+  },
+  {
+    "name": "libpng",
+    "version": "1.6.59",
+    "license": "libpng License",
+    "file": "libpng-1.6.59-LICENSE.txt"
+  },
+  {
+    "name": "proxy-libintl",
+    "version": "0.5",
+    "license": "LGPLv3（上流申告）",
+    "file": "proxy-libintl-0.5-COPYING.txt"
+  },
+  {
+    "name": "librsvg",
+    "version": "2.63.4",
+    "license": "LGPLv3（上流申告）",
+    "file": "librsvg-2.63.4-COPYING.txt"
+  },
+  {
+    "name": "libtiff",
+    "version": "4.7.2",
+    "license": "libtiff License (BSD-like)",
+    "file": "libtiff-4.7.2-LICENSE.md"
+  },
+  {
+    "name": "libultrahdr",
+    "version": "2.0.2",
+    "license": "MIT / Apache-2.0",
+    "file": "libultrahdr-2.0.2-LICENSE.txt"
+  },
+  {
+    "name": "libvips",
+    "version": "8.18.8",
+    "license": "LGPLv3（上流申告）",
+    "file": "libvips-8.18.8-LICENSE.txt"
+  },
+  {
+    "name": "libwebp",
+    "version": "1.6.0",
+    "license": "New BSD License",
+    "file": "libwebp-1.6.0-COPYING.txt"
+  },
+  {
+    "name": "libxml2",
+    "version": "2.15.4",
+    "license": "MIT License",
+    "file": "libxml2-2.15.4-COPYING.txt"
+  },
+  {
+    "name": "zlib-ng",
+    "version": "2.3.3",
+    "license": "zlib License",
+    "file": "zlib-ng-2.3.3-LICENSE.md"
+  },
+  {
+    "name": "画面素材の出典",
+    "version": "1.0.0",
+    "license": "各素材の原文を参照",
+    "file": "ASSETS.md"
+  },
+  {
+    "name": "Microsoft Fluent UI System Icons",
+    "version": "1.1.348",
+    "license": "MIT",
+    "file": "FluentUI-System-Icons-LICENSE.txt"
+  },
+  {
+    "name": "Microsoft Fluent UI System Icons NOTICE",
+    "version": "1.1.348",
+    "license": "NOTICE",
+    "file": "FluentUI-System-Icons-NOTICE.txt"
+  }
+]

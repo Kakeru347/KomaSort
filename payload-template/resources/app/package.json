@@ -1,0 +1,19 @@
+{
+  "name": "komasort",
+  "version": "1.0.0",
+  "description": "写真の取り込み・選別・比較と撮影分析",
+  "main": "dist/main.js",
+  "author": "LaboxWorks",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@xmldom/xmldom": "^0.9.12",
+    "exifr": "^7.1.3",
+    "sharp": "^0.35.6"
+  },
+  "private": true,
+  "overrides": {
+    "tar": "8.1.10",
+    "semver@7": "7.8.6"
+  }
+}
